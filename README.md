@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/suyashbarad/leetcode_suyash/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/suyashbarad/leetcode_suyash/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/suyashbarad/leetcode_suyash/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/suyashbarad/leetcode_suyash/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/suyashbarad/leetcode_suyash/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/suyashbarad/leetcode_suyash/tree/master/0704-binary-search) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/suyashbarad/leetcode_suyash/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/suyashbarad/leetcode_suyash/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/suyashbarad/leetcode_suyash/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/suyashbarad/leetcode_suyash/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/suyashbarad/leetcode_suyash/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/suyashbarad/leetcode_suyash/tree/master/0424-longest-repeating-character-replacement) |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/suyashbarad/leetcode_suyash/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/suyashbarad/leetcode_suyash/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/suyashbarad/leetcode_suyash/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
 | ------- |
@@ -94,17 +97,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/suyashbarad/leetcode_suyash/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/suyashbarad/leetcode_suyash/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/suyashbarad/leetcode_suyash/tree/master/0347-top-k-frequent-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/suyashbarad/leetcode_suyash/tree/master/0347-top-k-frequent-elements) |
 | [1046-last-stone-weight](https://github.com/suyashbarad/leetcode_suyash/tree/master/1046-last-stone-weight) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/suyashbarad/leetcode_suyash/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/suyashbarad/leetcode_suyash/tree/master/0347-top-k-frequent-elements) |
 ## String
 |  |
 | ------- |
@@ -172,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/suyashbarad/leetcode_suyash/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/suyashbarad/leetcode_suyash/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/suyashbarad/leetcode_suyash/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/suyashbarad/leetcode_suyash/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -318,4 +325,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/suyashbarad/leetcode_suyash/tree/master/0011-container-with-most-water) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/suyashbarad/leetcode_suyash/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
