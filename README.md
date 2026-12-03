@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/suyashbarad/leetcode_suyash/tree/master/0875-koko-eating-bananas) |
 | [0973-k-closest-points-to-origin](https://github.com/suyashbarad/leetcode_suyash/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/suyashbarad/leetcode_suyash/tree/master/1046-last-stone-weight) |
+| [1470-shuffle-the-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/suyashbarad/leetcode_suyash/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/1929-concatenation-of-array) |
