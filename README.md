@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/suyashbarad/leetcode_suyash/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/suyashbarad/leetcode_suyash/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/suyashbarad/leetcode_suyash/tree/master/0733-flood-fill) |
+| [0867-transpose-matrix](https://github.com/suyashbarad/leetcode_suyash/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/suyashbarad/leetcode_suyash/tree/master/0875-koko-eating-bananas) |
 | [0973-k-closest-points-to-origin](https://github.com/suyashbarad/leetcode_suyash/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/suyashbarad/leetcode_suyash/tree/master/1046-last-stone-weight) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/suyashbarad/leetcode_suyash/tree/master/0412-fizz-buzz) |
+| [0867-transpose-matrix](https://github.com/suyashbarad/leetcode_suyash/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/1929-concatenation-of-array) |
 ## Design
 |  |
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/suyashbarad/leetcode_suyash/tree/master/0074-search-a-2d-matrix) |
 | [0733-flood-fill](https://github.com/suyashbarad/leetcode_suyash/tree/master/0733-flood-fill) |
+| [0867-transpose-matrix](https://github.com/suyashbarad/leetcode_suyash/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/suyashbarad/leetcode_suyash/tree/master/1672-richest-customer-wealth) |
 ## Tree
 |  |
