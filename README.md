@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/suyashbarad/leetcode_suyash/tree/master/1672-richest-customer-wealth) |
+| [1920-build-array-from-permutation](https://github.com/suyashbarad/leetcode_suyash/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/1929-concatenation-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0412-fizz-buzz](https://github.com/suyashbarad/leetcode_suyash/tree/master/0412-fizz-buzz) |
 | [0867-transpose-matrix](https://github.com/suyashbarad/leetcode_suyash/tree/master/0867-transpose-matrix) |
+| [1920-build-array-from-permutation](https://github.com/suyashbarad/leetcode_suyash/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/1929-concatenation-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Design
