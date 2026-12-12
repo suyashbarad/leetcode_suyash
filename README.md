@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/suyashbarad/leetcode_suyash/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/suyashbarad/leetcode_suyash/tree/master/0973-k-closest-points-to-origin) |
+| [2235-add-two-integers](https://github.com/suyashbarad/leetcode_suyash/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/suyashbarad/leetcode_suyash/tree/master/2409-count-days-spent-together) |
 | [2469-convert-the-temperature](https://github.com/suyashbarad/leetcode_suyash/tree/master/2469-convert-the-temperature) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/suyashbarad/leetcode_suyash/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
