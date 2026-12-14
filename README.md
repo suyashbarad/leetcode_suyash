@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/suyashbarad/leetcode_suyash/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/suyashbarad/leetcode_suyash/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/suyashbarad/leetcode_suyash/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/0414-third-maximum-number) |
 | [0463-island-perimeter](https://github.com/suyashbarad/leetcode_suyash/tree/master/0463-island-perimeter) |
 | [0560-subarray-sum-equals-k](https://github.com/suyashbarad/leetcode_suyash/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/suyashbarad/leetcode_suyash/tree/master/0643-maximum-average-subarray-i) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/suyashbarad/leetcode_suyash/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/suyashbarad/leetcode_suyash/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/0414-third-maximum-number) |
 | [0973-k-closest-points-to-origin](https://github.com/suyashbarad/leetcode_suyash/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/2089-find-target-indices-after-sorting-array) |
