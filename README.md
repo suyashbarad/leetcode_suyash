@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/suyashbarad/leetcode_suyash/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/0977-squares-of-a-sorted-array) |
 | [1046-last-stone-weight](https://github.com/suyashbarad/leetcode_suyash/tree/master/1046-last-stone-weight) |
+| [1051-height-checker](https://github.com/suyashbarad/leetcode_suyash/tree/master/1051-height-checker) |
 | [1470-shuffle-the-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/suyashbarad/leetcode_suyash/tree/master/1672-richest-customer-wealth) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/0414-third-maximum-number) |
 | [0973-k-closest-points-to-origin](https://github.com/suyashbarad/leetcode_suyash/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/suyashbarad/leetcode_suyash/tree/master/1051-height-checker) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/suyashbarad/leetcode_suyash/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Heap (Priority Queue)
 |  |
@@ -386,4 +388,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/suyashbarad/leetcode_suyash/tree/master/2413-smallest-even-multiple) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/suyashbarad/leetcode_suyash/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/suyashbarad/leetcode_suyash/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
