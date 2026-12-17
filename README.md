@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/suyashbarad/leetcode_suyash/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/suyashbarad/leetcode_suyash/tree/master/0973-k-closest-points-to-origin) |
+| [1137-n-th-tribonacci-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/1137-n-th-tribonacci-number) |
 | [2235-add-two-integers](https://github.com/suyashbarad/leetcode_suyash/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/suyashbarad/leetcode_suyash/tree/master/2409-count-days-spent-together) |
 | [2413-smallest-even-multiple](https://github.com/suyashbarad/leetcode_suyash/tree/master/2413-smallest-even-multiple) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suyashbarad/leetcode_suyash/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/suyashbarad/leetcode_suyash/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/1137-n-th-tribonacci-number) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/suyashbarad/leetcode_suyash/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Bit Manipulation
 |  |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/suyashbarad/leetcode_suyash/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/suyashbarad/leetcode_suyash/tree/master/1137-n-th-tribonacci-number) |
 ## Recursion
 |  |
 | ------- |
